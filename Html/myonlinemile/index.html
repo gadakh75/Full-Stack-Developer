@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Online Meal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+      body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+      .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('https://cf.bstatic.com/xdata/images/hotel/max1024x768/73773893.jpg?k=f238da2e7fed30793b31d52f67afd33da2cde5960682ccd33fef41a5007bd73f&o=&hp=1'); /* ← इथे तुझा image path दे */
+      background-size: cover;
+      background-position: center;
+      filter: blur(8px);
+      z-index: -1;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div id="logo">
+            
+            <img src="https://res.cloudinary.com/zenbusiness/q_auto/v1/logaster/logaster-2018-05-1-google-logo.png"alt="MyOnlineMeal.com">
+        </div>
+    <ul>
+        <li class="item"><a href="#">Home</a></li>
+        <li class="item"><a href="#">Menu</a></li>
+        <li class="item"><a href="#">Services</a></li>
+        <li class="item"><a href="#">About Us</a></li>
+        <li class="item"><a href="#">Contact Us</a></li>
+        <li class="item"><a href="register.html">Register</a></li> 
+    </ul>
+    
+    </nav>
+    <style></style>
+    <h1 align="center">Welcome to My Online Meal</h1>
+    <h2>🍽️ My Online Meal – Order Now</h2>
+
+<div class="menu">
+  <div class="item">
+    <h3>🍕 Pizza</h3>
+    <p>₹150</p>
+    <button onclick="addToCart('Pizza', 150)">Add to Cart</button>
+  </div>
+  <div class="item">
+    <h3>🍔 Burger</h3>
+    <p>₹90</p>
+    <button onclick="addToCart('Burger', 90)">Add to Cart</button>
+  </div>
+  <div class="item">
+    <h3>🥤 Cold Drink</h3>
+    <p>₹40</p>
+    <button onclick="addToCart('Cold Drink', 40)">Add to Cart</button>
+  </div>
+</div>
+
+<h2>🛒 Your Cart</h2>
+<ul id="cart-list"></ul>
+<p id="total">Total: ₹0</p>
+<!-- Add this below the "Place Order" button -->
+<div id="payment-section" style="display:none;">
+  <h2>Select Payment Method</h2>
+  <form id="paymentForm" onsubmit="return completePayment(event)">
+    <label><input type="radio" name="payment" value="UPI" required> UPI</label><br>
+    <label><input type="radio" name="payment" value="Card"> Debit/Credit Card</label><br>
+    <label><input type="radio" name="payment" value="COD"> Cash on Delivery</label><br><br>
+
+    <button type="submit">Pay Now</button>
+  </form>
+</div>
+
+<button onclick="placeOrder()">Place Order</button>
+    
+    
+</body>
+</html>

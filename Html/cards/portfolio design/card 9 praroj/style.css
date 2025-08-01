@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 550px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #f7caca;
+    background-image: url("./images.jpg");
+    background-size: cover;
+}
+
+.NavBar1{
+    height: 60px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+}
+
+.logo-div{
+    height: 100%;
+    width: 20%;
+    /* background-color: #f14040; */
+}
+
+#logo1{
+    padding-left: 70px;
+    padding-top: 12px;
+    color: #ff7200;
+}
+
+.ri-eye-2-line{
+    font-size: 15px;
+    color: gray;
+}
+
+.menus-div{
+    height: 100%;
+    width: 60%;
+    /* background-color: #f5c54b; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+}
+
+.searchbar-div{
+    height:100% ;
+    width: 30%;
+    /* background-color: #7480e6; */
+    display: flex;
+    justify-content: center;
+}
+
+.SearchBox{
+    height:60% ;
+    width: 50%;
+    margin-top: 10px;
+    border-radius: 10px 0px 0px 10px ;
+    border: none;
+}
+
+.SearchBox::placeholder{
+    padding-left: 15px;
+}
+
+.btn{
+   display: flex;
+    align-items: center;
+    justify-content: flex-start;   
+    margin-top: 10px;
+    height: 60%;
+    width: 25%;
+    background-color: #ff7200;
+    color: #fff;
+    padding-left: 20px;
+    border-radius: 0px 10px 10px 0px;
+    border: none;
+}
+
+
+
+.box-countainor{
+    height: 525px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+}
+
+
+
+
+.text-div{
+    height: 94.4%;
+    width: 70%;
+    /* background-color: #81ddea; */
+    padding-left: 70px;
+    padding-top: 30px;
+}
+
+.Heading{
+    font-size: 55px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.develop{
+    color: #ff7200;
+}
+
+.para{
+    font-size: 23px;
+    color: rgba(0, 0, 0, 0.742);
+}
+
+.boton{
+    height: 35px;
+    width: 130px;
+    background-color: #fa6108;
+    border: none;
+    border-radius: 10px;
+}
+
+
+.img-div{
+    height: 85%;
+    width: 27%;
+    /* background-color: #f48bbf; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-div-main{
+    height:80%;
+    width: 80%;
+    background-color: #0a0909;
+    text-align: center;
+    border-radius: 15px;
+    /* border-left:2px solid rgb(221, 25, 25);
+    border-right: 2px solid rgb(228, 12, 48);
+    border-bottom: greenyellow;
+    border-top: 2px solid greenyellow ; */
+}
+
+.login-here{
+    height: 40px;
+    width: 60%;
+    background-color: #f8f5f5;
+    text-align: center;
+    margin-top: 20px;
+    border: none;
+    border-radius:10px ;
+}
+
+#LoginHere{
+    color: rgb(247, 180, 81);
+    font-size: 20px;
+}
+
+.emailsearchbox{
+    height: 25px;
+    width: 65%;
+    background-color: #0a0909;
+    /* text-decoration: none;
+    overflow: none; */
+    border: none;
+    border-bottom: 2px solid gray;
+
+}
+.emailsearchbox::placeholder{
+    color: rgb(250, 246, 246);
+    padding-left:10px ;
+    
+}
+
+.passwordsearchbox {
+    height: 25px;
+    width: 65%;
+    background-color: #0a0909;
+    /* text-decoration: none;
+    overflow: none; */
+    border: none;
+    border-bottom: 2px solid gray;
+
+}
+
+.passwordsearchbox::placeholder {
+    color: rgb(250, 248, 248);
+    padding-left: 10px;
+    
+}
+
+.forgot-password{
+    color: white;
+    font-size: 15px;
+    
+}
+
+.login {
+    height: 40px;
+    width: 60%;
+    background-color: #fa6108;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 10px;
+    border:none;
+}
+
+#Login {
+    color: rgb(12, 12, 12);
+    font-size: 20px;
+}
+
+.pyar{
+    color: #fff;
+    font: 20px;
+}
+
+.sign-up{
+    color: #f14040;
+}
+
+.icons{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+.ri-facebook-circle-fill{
+    color:rgb(84, 45, 242);
+    background-color: rgb(6, 5, 5);
+
+    font-size: 25px;
+    margin-right: 5px;
+    border-radius: 50%;
+}
+
+.ri-instagram-line{
+    color: rgb(252, 30, 63);
+    background-color:black ;
+    border-radius: 50%;
+    font-size: 25px;
+    margin-right: 5px;
+    
+}
+
+.ri-google-fill{
+    color: #fb0404;
+    background-color: rgb(14, 13, 13);
+    border-radius: 50px;
+    font-size: 25px;
+    margin-right: 5px;
+}
+
+.ri-twitter-line{
+    color: #0654fd;
+    font-size: 25px;
+    background-color:black;
+    margin-right: 5px;
+    border-radius: 50px;
+}
+
+.ri-skype-fill{
+    color: rgb(7, 103, 247);
+    font-size: 30px;
+    border-radius: 50px;
+    background-color:black ;
+    /* margin-right: 5px; */
+}
+
+

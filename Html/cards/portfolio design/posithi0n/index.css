@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html.body{
+    height: 555px;
+    width: 100%;
+    background-color: black;
+}
+
+.navBar{
+    height: 60px;
+    width: 100%;
+    background-color: rgb(231, 116, 116);
+    display: flex;
+}
+
+.nikylogo{
+    height: 100%;
+    width: 20%;
+    background-color: gray;
+    /* display: flex; */
+}
+
+.niky-logo-img{
+    height: 80%;
+    width: 80%;
+    background-color: #fff;
+    margin-top: 5px;
+    margin-left: 30px;
+    
+}
+
+.menus{
+    height: 100%;
+    width: 50%;
+    background-color: #eb6767;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    gap: 50px;
+    
+}
+
+.menu1{
+    height: 100%;
+    padding-top: 3%;
+    
+    
+}
+
+.menu1-NewFeatured{
+    height: 400px;
+    width: 800px;
+    background-color: rgb(250, 100, 100);
+    position: absolute;
+    top: 60px;
+    left: 300px;
+    display: none;
+ 
+    
+}
+
+.menus:hover + .menu1-NewFeatured{
+    display: block;
+    
+    /* background-color: #ed940d;
+    display: none; */
+}
+
+.menu1:hover{
+    /* height: 300px;
+    width: 40%; */
+    display:block;
+   
+    /* color: black; */
+}
+
+/* .menu1:hover{
+    color: rgb(229, 22, 22);
+} */
+
+
+
+
+.SearchBar{
+    height: 100%;
+    width: 30%;
+    background-color: black;
+}
+
+hover

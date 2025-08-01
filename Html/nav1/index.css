@@ -1,0 +1,240 @@
+/* universal */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* main-body */
+html,body{
+    height: 100%;
+    width: 100%;
+    /* background-color: blanchedalmond; */
+    
+}
+/* <index.html */
+/* header-section */
+/* navbar */
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(255, 72, 0);
+    display: flex;
+    align-items: center;
+    
+}
+/* logo */
+.logo{
+    height: 50Px;
+    width: 50px;
+    gap: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+}
+.logo1{
+    height: 20%;
+    width:5% ;
+    border-radius: 50%;
+    background-color: rgb(7, 174, 239);
+    display: flex;
+    text-align:center ;
+    justify-content: center;
+    align-items: center;
+    color: rgb(8, 8, 8);
+    font-size: 5px;
+}
+/* a tag cya khalchi design kadhyasathi */
+a{
+    text-decoration: none; /* underline nighte*/
+    font-size: 20px; /*fon-size kame jast karta yete*/
+}
+
+/* lists taknyasathi */
+.menu{ 
+    height: 100%;
+    width: 60%;
+    /* background-color: rgba(246, 168, 11, 0.653); */
+    display: flex;
+    align-items: center;        /*ubhya line la center la yete*/
+    justify-content: center;    /*aadvya line la center la yete*/
+    color: rgba(0, 0, 0, 0.902);             /* item/text la color set karnyasathi use kartat*/
+    gap: 20px;                  /*don items chya madhe gap genyasathi use hoto*/
+
+}
+.searchbar{
+    height: 25px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Sign-In{
+    color: white;
+}
+.Register{
+    color: white;
+}
+.searchbtn{
+    height:25px;
+    width: 22px;
+    font-size: 18px;
+}
+
+.btn{
+    height: 40px;
+    width: 150px;
+    border-radius: 30px;
+    color: black;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bot{
+    height: 20px;
+    width: 15;
+    font-size: 15px;
+}
+.profile{
+    font-size: 10px;
+    display: flex;
+    color: black;
+}
+
+.h3{
+    color:black
+}
+
+/*buttons*/
+
+.button{
+    height: 80%;
+    width: 25%;
+    /* background-color: greenyellow; */
+    gap: 30px;
+    display: flex;   /*   ubhe aslele items aadvya karnyasathi use kartat*/
+    align-items: center;
+    justify-content: center;
+    text-decoration: white;     /*text design karnyasathi*/
+    font-size: 50px;
+
+}
+/* sign in button */
+.signin{
+    height: 80%;
+    width: 30%;
+    border-radius: 15px;
+    /* text-decoration: white; */
+    background-color: blue;
+    color: rgb(247, 247, 250);
+    font-size: 15px;
+}
+/* register button */
+.Register{
+    height: 80%;
+    width: 30%;
+    font-size: 15px;
+    /* text-decoration: black; */
+    border-radius: 15px;
+    background-color: rgba(246, 8, 59, 0.902);
+    color: rgb(247, 247, 250);
+}
+/* /header-section */
+
+.horizontal-nav{
+    height: 100%;
+    width: 20%;
+    background-color: aqua;
+}
+
+.addmission{
+    height: 40px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Registraion{
+    height: 40px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Exam-Form{
+    height: 40px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Question-Papers{
+    height: 40px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Syllabus{
+    height: 40px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.Job-Opening{
+    height: 40px;
+    width: 100%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn{
+    height: 43px;
+    width:100% ;
+    background-color: rgb(247, 206, 5);
+    /* color: rgb(251, 8, 8); */
+    font-size: 15px;
+
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: center;
+    
+}
+
+/* </index.html> */
+
+
+
+
+
+
+

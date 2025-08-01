@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h2 align="center">Login</h2>
+
+<form id="loginForm" onsubmit="return validateLoginForm()">
+    <label for="loginEmail">Email or Username:</label>
+    <input type="text" id="loginEmail" required>
+
+    <label for="loginPassword">Password:</label>
+    <input type="password" id="loginPassword" required>
+
+    <input type="submit" value="Login">
+</form>
+
+<p align="center"><a href="forgot-password.html">Forgot Password?</a></p>
+
+</body>
+</html>

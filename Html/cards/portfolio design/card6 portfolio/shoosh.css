@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+html,body{
+    height: 200px;
+    width: 100%;
+    background-color:blanchedalmond;
+    display: flex;
+    gap: 15px;
+}
+
+.countaior{
+    height:340px;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding-top: 15px;
+}
+
+.box1{
+    height: 100%;
+    width: 23%;
+    background-color: #fff;
+}
+
+.image-div1{
+    height: 70%;
+    width: 100%;
+    background-color:whitesmoke;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+.Shoos1{
+    width: 80%;
+    height: 100%;
+    
+}
+
+.text-div1 {
+    height: 30%;
+    width: 100%;
+    background-color: #c70ce8;
+}
+
+.box2 {
+    height: 100%;
+    width: 23%;
+    background-color: #fff;
+    
+}
+
+.image-div2 {
+    height: 70%;
+    width: 100%;
+    background-color: whitesmoke;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+ 
+}
+
+.Shoos2 {
+    width: 80%;
+    height: 100%;
+
+}
+
+.text-div2 {
+    height: 30%;
+    width: 100%;
+    background-color: #c70ce8;
+}
+
+.box3 {
+    height: 100%;
+    width: 23%;
+    background-color: #fff;
+}
+
+.image-div3 {
+    height: 70%;
+    width: 100%;
+    background-color: whitesmoke;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+   
+}
+
+.Shoos3 {
+    width: 80%;
+    height: 100%;
+
+}
+
+.text-div3 {
+    height: 30%;
+    width: 100%;
+    background-color: #c70ce8;
+}
+
+.box4 {
+    height: 100%;
+    width: 23%;
+    background-color: #fff;
+}
+
+.image-div4 {
+    height: 70%;
+    width: 100%;
+    background-color: whitesmoke;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+   
+}
+
+.Shoos4 {
+    width: 80%;
+    height: 100%;
+    
+
+}
+
+.text-div4 {
+    height: 30%;
+    width: 100%;
+    background-color: #c70ce8;
+}

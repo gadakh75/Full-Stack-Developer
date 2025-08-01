@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navBar{
+    height: 60px;
+    width:100%;
+    border-radius:30px;
+    background-color: rgb(85, 208, 235);
+    display:flex;
+}
+
+.menus ul{
+    display:flex;
+    gap:50px;
+}
+
+.logo{
+    height:100%;
+    width: 20%;
+    background-color: rgb(132, 132, 233);
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size:30px;
+    font-weight:border;
+
+}
+
+.menus{
+    height:100%;
+    width: 60%;
+    background-color:salmos;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.contactMe{
+    height: 100%;
+    width: 20%;
+    /*background-color: blueviolet;*/
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contactMe span{
+    height:40px;
+    width:120px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;;
+}

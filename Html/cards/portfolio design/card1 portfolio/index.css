@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 500px;
+    width: 100%;
+    box-sizing: border-box;
+    /* background-color: rgb(163, 231, 243); */
+}
+
+/* webpage */
+
+.webpage{
+    height: 600px;
+    width: 100%;
+    /* background-color:rgb(234, 112, 112); */
+    padding-top: 40px;
+    padding-bottom: 60px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+/* navBar */
+
+.navBar{
+    height: 10%;
+    width: 100%;
+    display: flex;
+    background-color: rgb(54, 51, 51);
+    
+}
+
+/* logo start */
+
+.logo{
+    height:100%;
+    width: 15%;
+    color: white;
+    /* background-color: red; */
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* logo end */
+
+/* menus start */
+
+.menus{
+    
+    height: 100%;
+    width: 85%;
+    color: white;
+    
+    /* background-color: rgba(116, 249, 22, 0.784); */
+    /* text-align: -end; */
+    display: flex;
+    align-items: center;
+    padding-left: 90px;
+    justify-content:flex-end;
+    gap: 50px;
+    
+}
+
+/* anchor tag */
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+/* h */
+
+.h {
+    height: 100%;
+    width: 5px;
+    /* background-color: #1808f7; */
+}
+
+/* hero-div */
+
+.hero-div{
+    height: 100%;
+    width: 100%;
+    background-color: #090909f3;
+    display: flex;
+    /* border-radius: 20%; */
+}
+
+/* .image-div */
+
+.image-div{
+    height: 100%;
+    width: 40%;
+    background-color: rgb(227, 85, 85);
+    
+}
+
+#img1{
+    width:100%;
+    height:100%;
+}
+
+/* text-div */
+
+.text-div{
+    height: 100%;
+    width: 60%;
+    background-color: #0b0b09e1;
+    color: #fff;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px;
+    
+}
+
+.txt{
+    text-align:end;
+   
+    
+
+}
+
+#port{
+    text-align: start;
+    margin-left: 65px;
+}
+
+.para{
+    font-size: 12px;
+    margin-left: 48px;
+    margin-right: 42px;
+}
+
+.Explor-Now{
+    background-color: #faf5f5;
+    color: rgb(12, 12, 12);
+    height: 50px;
+    width: 120px;
+    border: none;
+    
+
+}
+
+.Play-Now{
+    background-color: #070707ed;
+    color: #f1ecec;
+        height: 50px;
+        width: 120px;
+        
+        
+        border: none;
+        
+}
+
+.boton{
+    display: flex;
+    gap: 60px;
+    justify-content: flex-start;
+    margin-left: 65px;
+}
+
+.pyara{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 10px;
+    margin-top: 100px;
+    margin-left: 230px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    
+}

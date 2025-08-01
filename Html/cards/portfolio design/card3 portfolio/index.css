@@ -1,0 +1,613 @@
+/* homepage start */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,head{
+    height: 550px;
+    width: 100%;
+    background-color: #fdfbfb;
+}
+/* navbar start */
+
+.navBar{
+    height: 60px;
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+
+}
+
+/* logo */
+
+.logo{
+    height: 100%;
+    width: 15%;
+    color: purple;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#A{
+    color: blueviolet;
+}
+
+#M{
+    color:rgb(184, 116, 248);
+}
+
+#G{
+    color: rgb(252, 4, 103);
+}
+
+/* menus */
+
+.menus{
+    height: 100%;
+    width: 70%;
+    background-color: #fff;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 50px;
+    
+    /* margin-right: 10px; */
+    
+}
+
+/* menu color */
+
+.menus menu{
+    text-decoration: none;
+    font-size: 100%;
+    color:#000;
+    
+    
+}
+
+/* buttons :start */
+ 
+.button{
+    height:100%;
+    width:20%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15%;
+    padding-right: 5px;
+    /* color-interpolation-filters: linearRGB;
+    color: rgb(239, 37, 37)rgb(28, 243, 157); */
+}
+
+/* resume download buttons */
+
+.btn-a{
+    height:40px;
+    width:120px;
+    background-color:#fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* color-interpolation-filters: linearRGB;
+    color: rgb(239, 37, 37)rgb(28, 243, 157); */
+}
+
+/* brightnes button */
+
+.btn-b{
+    height: 40px;
+        width: 40px;
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* color-interpolation-filters: linearRGB;
+        color: rgb(239, 37, 37)rgb(28, 243, 157); */
+
+}
+
+/* color button cya atil content */
+.b{
+    color:rgb(14, 8, 8);
+}
+
+/* sun font */
+
+.ri-sun-line{
+    font: 100%;
+}
+
+/* hero div start */
+
+.hero-div{
+    height: 600px;
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+}
+
+/* text div start */
+
+.text-div{
+    height: 600px;
+    width: 60%;
+    /* background-color: #efebeb; */
+}
+
+/* available section paragraph */
+
+.Available{
+    height: 50px;
+        width: 100%;
+        /* background-color: #ce29ef; */
+        display: flex;
+        align-items: center;
+        margin-top: 60px;
+        gap: 10px;
+}
+
+/* main heading :start */
+
+.txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-left: 55px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    
+}
+
+.adi{
+    color: purple;
+    
+}
+
+.patil{
+    color: rgb(245, 57, 88);
+}
+
+.head{
+    
+    margin-left: 55px;
+    font-size: 400%;
+    
+    }
+
+.stack{
+    color:#dc2bf3;
+}
+.full{
+    color: rgb(11, 11, 11);
+    margin-left: 55px;
+    font-size: 20px;
+}
+
+/* buttons in middle */
+
+.bton{
+    height:40px;
+    width:100%;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+/* midale buttons start */
+
+.btoon1{
+    height:35px;
+    width: 23%;
+    border-radius: 15px;
+    color: transparent;
+    border:none;
+    color: #fff;
+    background-color:blue;
+}
+
+.btoon2 {
+    height: 30px;
+    width: 20%;
+    border-radius: 15px;
+    border: none;
+    color: #fff;
+    background-color: rgb(208, 56, 235);
+}
+
+.btoon3 {
+    height: 30px;
+    width: 20%;
+    border-radius: 15px;
+    border: none;
+    color: #fff;
+    background-color: rgb(49, 183, 245);
+}
+
+
+.btoon4 {
+    height: 30px;
+    width: 20%;
+    border-radius: 15px;
+    border: none;
+    color: #fff;
+    background-color: rgb(28, 243, 157);
+}
+
+.btoon5 {
+    height: 30px;
+    width: 20%;
+    border-radius: 15px;
+    border: none;
+    color: #fff;
+    background-color: rgb(244, 89, 78);
+}
+
+.btoon6 {
+    height: 30px;
+    width: 20%;
+    border-radius: 15px;
+    border: none;
+    color: #fff;
+    background-color: rgba(234, 182, 26, 0.824);
+}
+
+/* midale buttons end */
+
+#botom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btton{
+        height: 40px;
+        width: 100%;
+        /* background-color: green; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+}
+
+.para{
+            height: 40px;
+            width: 100%;
+            /* background-color: green; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+}
+
+/* end button in .hero-div */
+
+.btm{
+    height:50px;
+    width:100%;
+    /* background-color: #ce29ef; */
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+    gap: 10px;
+    
+}
+
+
+
+.btn1{
+    height: 40px;
+    width: 170px;
+    background-color:blueviolet ;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+}
+
+.btn2{
+        height: 40px;
+        width: 170px;
+        background-color: #fff;
+        color: #0a0909;
+        border-radius: 10px;
+        border: none;
+}
+
+
+/* .image-div start */
+
+.image-div{
+    height: 600px;
+    width: 40%;
+    /* background-color: #ec8989; */
+    display: flex;
+    /* background: #efebeb; */
+    justify-content: center;
+    align-items: center;
+    
+}
+
+/* image */
+
+.image-div img{
+    width: 400px;
+    border-radius: 50%;
+    /* background-color: #fff; */
+
+
+    
+}
+
+/* icons start */
+
+  .icon{
+    margin-left: 55px;
+    display: flex;
+    gap: 20px;
+  }  
+
+  /* a tag start */
+  a{
+    text-decoration: none;
+    color:rgb(7, 7, 7);
+    font-size: 20px;
+  }
+
+
+
+  #ikon{
+    font-size: 20px;
+    
+  }
+
+  /* ikon end */
+
+  /* homepage end */
+.blank-div{
+    display: flex;
+    justify-content: center;
+    
+    /* color: aqua; */
+}
+  .about-div{
+    height: 555px;
+    width: 70%;
+    background-color: #fff;
+  }
+
+  /* .navBar-About */
+
+  .navBar-About{
+    height: 50px;
+    width: 100%;
+    /* background-color: #fd7070; */
+    display:flex;
+    
+  }
+
+
+  /* .logo-b-div */
+
+  .logo-b-div{
+    height: 100%;
+    width: 15%;
+    /* background-color: #f1a014; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* chaild logo */
+
+  #logo-a{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+
+  }
+
+  /* .content-div */
+
+.content-div{
+    height: 100%;
+    width: 70%;
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #000;
+
+  }
+
+  /* menu div */
+
+  .menu-div{
+    height: 100%;
+    width: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+  }
+
+  /* navBar btn-menu
+   */
+  .btn3{
+    height: 40px;
+    width: 100px;
+    color: black;
+    background-color: #fff;
+    border: none;
+  }
+
+  /* About-counntainer */
+
+  .About-counntainer{
+    height: 550px;
+    width: 100%;
+    /* background-color: #e7cd75; */
+  }
+
+  .div-txt{
+    height: 12%;
+    width: 100%;
+    /* background-color: #ee7979; */
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    padding-left: 40px;
+  }
+
+   .div-tx {
+       height: 8%;
+       width: 100%;
+       /* background-color: #65d3ef; */
+       display: flex;
+       align-items: center;
+       font-size: 25px;
+       padding-left: 40px;
+       font-size: 13px;
+       justify-content: flex-end;
+   }
+
+   
+/* img 1 div */
+   .img-1-div{
+        height: 100%;
+        width:50%;
+     background-color: #fff;
+   }
+
+   /* img1 */
+
+   .img1{
+    height: 60%;
+    width: 80%;
+    /* background-color: #f50909; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 1px;
+    padding-left: 35px;
+   }
+
+   /* child of img 1 */
+   .img0{
+    width: 80%;
+    height: 80%;
+    display: flex;
+    justify-content: flex-start;
+    
+
+   }
+
+   /* img 2 div */
+
+   .img2-div{
+        height: 100%;
+        width: 60%;
+        /* background-color: rgb(211, 108, 108); */
+        display: flex;
+        
+   }
+
+   /* img parent div */
+   .About-container-img-2 {
+       height: 220px;
+       width: 100%;
+       /* background-color: rgb(7, 7, 7); */
+       display: flex;
+       
+   }
+/* img2 */
+
+   .img2{
+    /* height: 300px; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+   
+    
+   }
+
+/*  btn div text*/
+
+   .txts{
+    height: 30%;
+    width: 80%;
+    /* background-color: #e29511; */
+    font-size: 19px;
+    display: flex;
+    align-items: flex-end;
+    padding-left: 35px;
+
+    
+    
+   }
+
+   /* btn */
+
+   .Talk-To-US {
+       height: 100%;
+       width: 70px;
+    font-size: 25px;
+    color: #000;
+    display: flex;
+    align-items:center;
+    /* padding-right: 50px; */
+
+   }
+
+/* btn-3 */
+
+   .btn-3 {
+            height: 40px;
+            width: 170px;
+            border-radius: 10px;
+            background-color: #f8f9fa;
+            color: #0ca9f8;
+            border-color: #6bbfd4;
+            
+
+   }
+
+/* botam paragraph parent div */
+
+   .divtxt-bot0m{
+    height: 22%;
+    width: 96%;
+    /* background-color: green; */
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 35px;
+   }
+
+   /* botom para child div text */
+
+   .divtxt-bot0m-text{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+   }
+
+/* span botom text */
+
+   #span{
+    color:#0165fc;
+   }
+
+
+
+

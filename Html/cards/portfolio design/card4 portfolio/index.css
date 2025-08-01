@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding:0;
+
+}
+
+html,body{
+    height: 500px;
+    width: 100%;
+    background-color: gold;
+}
+
+.heading{
+    height:25%;
+    width: 100%;
+    background-color: #fff;
+}
+
+.head{
+    padding-left: 45%;
+    color: orange;
+    font-size: 40px;
+
+}
+
+.para{
+    font-size: 22px;
+}
+
+
+/* .main-countanior */
+
+.main-countainor{
+    height: 460px;
+    width: 100%;
+    background-color: aqua;
+    padding-left: 30px;
+}
+
+.main-div-card{
+    height: 200px;
+    width: 95%;
+    background-color: rgb(228, 7, 7);
+    display: flex;
+    gap: 30px;
+    
+}
+
+.card1{
+    height:100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+    border-radius: 25px;
+    
+
+}
+
+.logo1{
+    height:80%;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px 25px 0px 0px;
+
+}
+
+#logo1-img{
+    height:100%;
+    width: 100%;
+}
+
+.div-html{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* text-align: center; */
+    
+}
+
+
+.card2 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+    border-radius: 25px;
+
+}
+
+.logo2 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    border-radius: 25px 25px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo2-img {
+    height: 80%;
+    width: 20%;
+}
+
+.div-html {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* text-align: center; */
+}
+
+.card3 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+    border-radius: 25px;
+
+}
+
+.logo3{
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 25px 25px 0px 0px ; 
+}
+
+#logo3-img {
+    height: 70%;
+    width: 20%;
+}
+
+#sasslogo{
+    height: 90%;
+    width: 90%;
+}
+
+.card4 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+    border-radius: 25px;
+
+}
+
+.logo4 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    border-radius: 25px 25px 0px 0px;
+}
+
+#jslogo {
+    height: 90%;
+    width: 80%;
+    
+}
+
+.card5 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+
+}
+
+.logo5 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    background-image: url("./card-img/card1.jpg");
+    background-size: cover;
+}
+
+#logo5-img {
+    height: 80%;
+    width: 20%;
+}
+
+.main-div-card-1 {
+    height: 200px;
+    width: 95%;
+    background-color: rgb(228, 7, 7);
+    display: flex;
+    gap: 40px;
+
+}
+
+.card6 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+
+}
+
+.logo6 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    background-image: url("./card-img/card2.jpg");
+        background-size: cover;
+}
+
+#logo6-img {
+    height: 80%;
+    width: 20%;
+}
+
+.card7 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+
+}
+
+.logo7 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    background-image: url("./card-img/card4.jpg");
+        background-size: cover;
+}
+
+#logo7-img {
+    height: 80%;
+    width: 20%;
+}
+
+.card8 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+
+}
+
+.logo8 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    background-image: url("./card-img/card5.jpg");
+        background-size: cover;
+}
+
+#logo8-img {
+    height: 80%;
+    width: 20%;
+}
+
+.card9 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+
+}
+
+.logo9 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    background-image: url("./card-img/card7.jpg");
+        background-size: cover;
+}
+
+#logo9-img {
+    height: 80%;
+    width: 20%;
+}
+
+.card10 {
+    height: 100%;
+    width: 20%;
+    background-color: rgb(237, 237, 242);
+
+}
+
+.logo10 {
+    height: 80%;
+    width: 100%;
+    background-color: #000;
+    background-image: url("./card-img/card9.jpg");
+        background-size: cover;
+}
+
+#logo10-img {
+    height: 80%;
+    width: 20%;
+}
+

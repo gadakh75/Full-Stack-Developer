@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign-in.html</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<h2 align="center">New User Registration</h2>
+
+<form id="registerForm" onsubmit="return validateRegisterForm()">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email ID:</label>
+    <input type="email" id="email" required>
+
+    <label for="phone">Phone No:</label>
+    <input type="tel" id="phone" required pattern="[0-9]{10}">
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" required>
+
+    <label for="confirm">Confirm Password:</label>
+    <input type="password" id="confirm" required>
+
+    <input type="submit" value="Register">
+</form>
+
+</body>
+</html>

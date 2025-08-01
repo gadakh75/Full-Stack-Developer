@@ -1,0 +1,159 @@
+/* universal Selector */
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+html.body{
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+}
+/* webpage-body */
+.webpage-body{
+   height:600px;
+   width: 100%;
+  background: burlywood;
+}
+/* top-navBar */
+.topnav{
+    height:30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background-color: skyblue;
+
+}
+/* navBar */
+.navBar{
+    height:40px;
+    width: 100%;
+    display:flex;
+    background-color: rgb(248, 249, 247);
+}
+/* logo */
+.logo{
+    height:100%;
+    width: 15%;
+    /* background: blue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+/* logo image */
+.logo img{
+    height: 40px;
+    width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+    
+}
+/* list/main */
+.main{
+    height: 100%;
+    width: 50%;
+    /* background-color: blueviolet; */
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+/* buttons */
+.buttons{
+    height:90%;
+    width: 35%;
+   
+    /* background-color: brown; */
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* sign in */
+.signin{
+    height: 90%;
+    width: 100px;
+     border-radius: 20px;
+    background-color: blue;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* Register */
+.register{
+    height: 90%;
+    width:100px;
+     border-radius: 20px;
+    background-color: red;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* SearchBar */
+.searchBar{
+    height: 80%;
+    display: flex;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+}
+/* Search */
+.searchBar search{
+    height:30%;
+    width: 100px;
+    border-radius:20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(250, 242, 242);
+    display: flex;
+    
+}
+
+
+.card1{
+    height:540px;
+    width: 50%;
+    background-color:rgb(245, 245, 247);
+
+}
+.card1 h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+.card1 p{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+
+/* card2 */
+
+.card2{
+    height:540px;
+    width:50%;
+    width: 50%;
+    display: flex;
+    align-items:flex-start;
+    
+    justify-content: center;
+    background-color: #ec0707;
+}
+
+.my-image{
+    border-radius: 10%;
+
+}

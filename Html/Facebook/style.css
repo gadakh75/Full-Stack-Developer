@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+}a{
+  text-decoration:none;
+}
+.container{
+  display:flex;
+  justify-content: center;
+  align-items:center;
+  height:100vh;
+}
+.left{
+  flex:1;
+  padding: 50px;
+}
+.left h1{
+  color:#1877f2;
+  font-size:60pc;
+}
+.right{
+  background-color:#fff;
+  padding:30px;
+  border-radius:10px;
+  max-width:400px;
+  width:100%;
+}
+input{
+  width:100%;
+  padding: 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border: radius 5px;;
+}
+
+  button{
+    width:15px;
+    margin: top 10px;
+    background-color:#1877f2;
+    color:white;
+    font-size: 16px;
+    border:none;
+    border: radius 5px;
+  }
+  .create-btn{
+    background-color:#42b72a;
+  }
+  .navbar{
+    background-color:#1877f2;
+    padding:15px;
+    display:flex;justify-content:space between;
+    color:white;
+  }
+  .nav-links a{
+    margin-left:15px;
+    color:white;
+    font-weight:bold;
+
+  }
+  .feed, .profile{
+    padding: 30px;
+
+  }
+  .post{
+    background-color:white;
+    padding:15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+  .profile-header{
+    text-align: center;
+  }
+  .profile-header img{
+    border: radius 50px;
+  }

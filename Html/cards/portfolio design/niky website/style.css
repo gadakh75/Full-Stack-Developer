@@ -1,0 +1,696 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar1{
+    height: 40px;
+    width: 100%;
+    background-color: #F5F5F5;
+    display:flex;
+}
+
+.navbar1 .logo1{
+    height: 100%;
+    width:20% ;
+    /* background-color: gray; */
+    padding-left: 50px;
+}
+
+.navbar1 #logo1-img{
+    height: 100%;
+    width: 30%;
+    
+}
+
+.navbar1 .topnav-items{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding-left: 650px;
+    
+}
+
+#a1{
+    text-decoration: none ;
+    color: black;
+    font-size: 7px;
+
+}
+
+#a1:hover{
+    color: grey;
+    /* background-color: #d55f5f; */
+    
+    padding: 12px 0px 12px 0px;
+    
+}
+
+
+
+.box1{
+    height: 300px;
+    width: 20%;
+    background-color: red;
+    position: absolute;
+    top: 40px;
+    right: 16%;
+    display: none;
+}
+
+.help:hover + .box1{
+    display: block;
+}
+
+.box1:hover{
+    display: block;
+}
+
+.content1{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(240, 232, 232);
+    
+    padding: 5% 0% 0% 10%;
+    
+}
+
+h3{
+    margin-bottom: 5%;
+}
+
+li{
+    margin-bottom: 4%;
+}
+
+.navbar2{
+    height: 60px;
+    width: 100%;
+    background-color: #47e81b;
+    display: flex;
+}
+
+.nikylogo{
+    height: 100%;
+    width: 10%;
+    /* background-color: #fff; */
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding-left: 60px;
+
+}
+
+.nikylogoimg1{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    
+}
+
+.menus{
+    height: 100%;
+    width: 65%;
+    background-color: #1295e7;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10%;
+    
+}
+
+#a2 {
+    text-decoration: none;
+    color: black;
+    font-size: 10px;
+    text-decoration: none;
+
+}
+
+#a2:hover {
+    color: grey;
+    /* background-color: #d55f5f; */
+
+    padding: 12px 0px 12px 0px;
+
+}
+
+
+
+
+
+
+/* new item */
+
+.nev-a{
+        font-size: 10px;
+        /* background-color: #fff; */
+        padding: 16px 0px 16px 0px;
+
+    }
+
+    
+
+
+
+
+
+.box2{
+    height: 450px;
+    width: 100%;
+    background-color: rgb(228, 228, 221);
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    display: none;
+
+}
+
+.nev-a:hover + .box2{
+    display: block;
+}
+
+.box2:hover{
+    display:block;
+}
+
+.content-2 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 30px;
+}
+
+
+
+/* men item */
+
+.men-a {
+    font-size: 10px;
+    /* background-color: #fff; */
+    padding: 16px 0px 16px 0px;
+}
+
+.box3 {
+    height: 530px;
+    width: 100%;
+    background-color: rgb(228, 228, 221);
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    display: none;
+
+}
+
+.men-a:hover + .box3 {
+    display: block;
+}
+
+.box3:hover {
+    display: block;
+}
+
+.content-3 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 30px;
+}
+/* women item */
+.women-a {
+    font-size: 10px;
+    /* background-color: #fff; */
+    padding: 16px 0px 16px 0px;
+}
+
+.box4 {
+    height: 560px;
+    width: 100%;
+    background-color: rgb(228, 228, 221);
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    display: none;
+
+}
+
+.women-a:hover + .box4 {
+    display: block;
+}
+
+.box4:hover {
+    display: block;
+}
+
+.content-4 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 30px;
+}
+
+/* kid item  */
+
+.kids-a {
+    font-size: 10px;
+    /* background-color: #fff; */
+    padding: 16px 0px 16px 0px;
+}
+
+.box5 {
+    height: 450px;
+    width: 100%;
+    /* background-color: rgb(6, 252, 22); */
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    display: none;
+
+}
+
+.kids-a:hover+.box5 {
+    display: block;
+}
+
+.box5:hover {
+    display: block;
+}
+
+.content-5 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding-top: 30px;
+}
+
+
+/* sale item  */
+
+.sale-a {
+    font-size: 10px;
+    /* background-color: #fff; */
+    padding: 16px 0px 16px 0px;
+}
+
+.box6 {
+    height: 350px;
+    width: 100%;
+    background-color: rgb(228, 228, 221);
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    display: none;
+
+}
+
+.sale-a:hover + .box6 {
+    display: block;
+}
+
+.box6:hover {
+    display: block;
+}
+
+/* aatil content sathi */
+
+.content-6{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    gap: 60px;
+    padding-top: 30px;
+}
+
+/* li la font size dili */
+
+li{
+    font-size: 14px;
+}
+
+/* navbar2 chi anchor tag la underline keli */
+
+#a2:hover{
+    text-decoration: underline;
+
+}
+
+
+
+
+
+/* snkrs */
+
+.snkrs-a {
+    font-size: 10px;
+    /* background-color: #fff; */
+    padding: 16px 0px 16px 0px;
+}
+
+/* snkrs la hover kela ani size vagire set keli */
+
+.box7{
+    height: 300px;
+    width: 100%;
+    background-color: rgb(252, 55, 6);
+    position: absolute;
+    top: 100px;
+    right: 0px;
+    display: none;
+
+}
+
+.snkrs-a:hover+.box7 {
+    display: block;
+}
+
+.box7:hover {
+    display: block;
+}
+
+/* sarv ul  h3 heding la hover deun color change kela */
+
+#ul-1:hover{
+  color: gray;
+}
+
+
+/* li la hover karun color change kela */
+
+#li-1{
+    color: gray;
+}
+
+#li-1:hover{
+    color: black;
+}
+
+
+/* searchBar */
+
+.searchBar-div{
+    height: 100%;
+    width: 15%;
+    
+    /* background-color: #d7e180; */
+}
+
+.btn-1{
+    height: 100%;
+    width: 100%;
+    background-color: #eb8a8a;
+    border: none;
+    
+}
+
+.search{
+    height: 54%;
+    width: 80%;
+    border-radius: 25px;
+    border: none;
+    border: 1px solid black;
+    /* margin-left: 10%; */
+}
+
+.search:hover{
+    background-color: rgb(171, 167, 167);
+    
+}
+
+.search::placeholder{
+    padding-left: 10%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+.ri-search-line{
+    font-size: 31px;
+    background-color: rgb(199, 191, 191);
+    position: relative;
+    top: 7px;
+    right: 173px;
+    border-radius: 50%;
+
+    
+}
+
+.icons2{
+    height: 100%;
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background-color: #fff;
+    
+    
+}
+
+.btn-2:hover{
+    background-color:rgb(199, 191, 191);
+}
+
+.btn-2{
+    height: 90%;
+    width: 40%;
+    font-size: 30px;
+    border-radius: 50%;
+    border: none;
+}
+
+
+.hero-div1{
+    height: 560px;
+    width: 100%;
+    background-color: #f1ad64;
+}
+
+.para1 {
+    display: flex;
+    justify-content: center;
+    /* padding-top: 50px; */
+    font-size: 18px;
+}
+
+.a4{
+    display: flex;
+    justify-content: center;
+    padding-top:  10px; ;
+    font-size: 15px;
+    color: black;
+}
+
+.image-box1{
+    height: 90%;
+    width: 100%;
+    background-color: aqua;
+    background-image: url(./students-group-img.jpg);
+    background-size: cover;
+}
+
+
+.hero-div2{
+    height: 300px;
+    width: 100%;
+    background-color: aqua;
+}
+
+.para2{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.hero-head2{
+    text-align: center;
+    font-size: 50px;
+}
+
+.para3 {
+    display: flex;
+    justify-content: center;
+    font-size: 19px;
+    
+}
+
+/* .btn-3 {
+    display: flex;
+    justify-content: center;
+
+} */
+
+
+
+.btn-3{
+    height: 40px;
+    width: 100px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: rgb(4, 4, 4);
+    margin-left: 655px;
+    border-radius: 25px;
+}
+
+.featured{
+    padding-left: 80px;
+}
+
+.div-select-div{
+    height: 800px;
+    width: 100%;
+    background-color: #b94646;
+    
+}
+
+.div-img-containor1{
+    height: 400px;
+        width: 100%;
+        background-color: #ddded3;
+        display: flex;
+}
+
+.card1{
+    height: 100%;
+    width: 50%;
+    background-color: #bad40f;
+    /* background-image: url("./army-shoes.jpg"); */
+        background-size: cover;
+}
+
+.armi-shoos-img1{
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    
+}
+
+
+.card2{
+    height: 100%;
+    width: 50%;
+    background-color: #12d40f;
+    background-image: url("./shoos1-image-in-image-conainor.jpg");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.Shoosimg-1{
+    height: 100%;
+    width: 100%;
+    
+}
+
+
+.div-img-containor2{
+    height: 400px;
+        width: 100%;
+        background-color: #ddded3;
+        display: flex;
+}
+
+.card3 {
+    height:100%;
+    width:50%;
+    background-color:#2d0fd4;
+    background-image:url("./shoes2.jpg");
+    background-size:cover;
+}
+
+.card4 {
+    height: 100%;
+    width: 50%;
+    background-color: #d40fcd;
+     /* background-image: url("./cycle-img.jpg"); */
+}
+
+.cycle-img{
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    
+}
+
+.hero-div3{
+    height: 500px;
+    width: 100%;
+    background-color: #d19393;
+}
+
+.Shop{
+    padding-left: 80px;
+    padding-top: 4%;
+}
+
+.div-select-div2{
+    height:300px ;
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    
+    gap: 20px;
+    padding-left: 3%;
+}
+
+
+
+.box-1{
+    height: 100%;
+    width: 20%;
+    background-color: red;
+    border-radius: 20px;
+    
+}
+
+
+
+.box-2 {
+    height: 100%;
+    width: 20%;
+    background-color: red;
+}
+
+.box-3 {
+    height: 100%;
+    width: 20%;
+    background-color: red;
+}
+
+.box-4 {
+    height: 100%;
+    width: 20%;
+    background-color: red;
+}
+
+.box-5 {
+    height: 100%;
+    width: 20%;
+    background-color: red;
+}
+
